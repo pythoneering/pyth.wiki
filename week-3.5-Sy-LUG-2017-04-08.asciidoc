@@ -14,16 +14,16 @@ Clive,
 
 Interests included:-
 Core python code familiarity,
-Technologies around python - IDE, csv, Anaconda,
+Technologies around python - IDE, code repository sharing and versioning, git, svn, Anaconda,
 Dive into a project, eg Solitaire card game - PySolFC,  but risk getting side tracked into something of little core interest,
 
 
-List of tools for the project - working with python code,
+List of tools for the project - working with python code, Python V2.x or V3.x,
 
 Suggestions for projects to focus work activity and provide a real life example to work upon:-
 Project - access data hosted on several databases,
-Project - access a file to simulate reading data from a datatbase,
-Project - access an item of data, such as the output of linux date command,
+Project - access a file to simulate reading data from a database,
+Project - access an item of data, such as the output of linux date command, or read a file,
 
 
 http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
@@ -33,7 +33,10 @@ We tried to make 2x intercommunicating processes to simulate data hosted on seve
 
 
 Update 2017-04-12
-Bill did some googling and found some sources of possible solutions to these project tasks. This list is to hold the references for future study.
+Bill did some googling and found some sources of possible solutions to these project tasks. This list of  references for future study.
+
+Project - access an item of data, such as the output of linux cli command,
+http://www.python-course.eu/os_module_shell.php
 
 
 Project - access a file to simulate reading data from a datatbase,
@@ -42,7 +45,7 @@ https://docs.python.org/2/tutorial/inputoutput.html
 
 Project - access data hosted on several databases,
 http://www.oracle.com/technetwork/articles/dsl/python-091105.html
-http://www.python-course.eu/sql_python.php
+http://www.python-course.eu/sql_python.php   -  using SQLite and MySQL from Python
 Google shows loads of discussion of connection to MySQL
 
 
