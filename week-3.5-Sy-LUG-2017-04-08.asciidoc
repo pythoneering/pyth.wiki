@@ -1,0 +1,50 @@
+Round table discussion - whats your interest, background
+------------------------------------------------
+
+Anthony,
+Tom,
+John W
+Gareth, 
+Dave,
+Bill,
+Peter,
+Mike,
+Clive,
+
+
+Interests included:-
+Core python code familiarity,
+Technologies around python - IDE, csv, Anaconda,
+Dive into a project, eg Solitaire card game - PySolFC,  but risk getting side tracked into something of little core interest,
+
+
+List of tools for the project - working with python code,
+
+Suggestions for projects to focus work activity and provide a real life example to work upon:-
+Project - access data hosted on several databases,
+Project - access a file to simulate reading data from a datatbase,
+Project - access an item of data, such as the output of linux date command,
+
+
+http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
+
+We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that this was an ambitious challenge to take on.
+
+
+
+Update 2017-04-12
+Bill did some googling and found some sources of possible solutions to these project tasks. This list is to hold the references for future study.
+
+
+Project - access a file to simulate reading data from a datatbase,
+https://docs.python.org/2/tutorial/inputoutput.html
+
+
+Project - access data hosted on several databases,
+http://www.oracle.com/technetwork/articles/dsl/python-091105.html
+http://www.python-course.eu/sql_python.php
+Google shows loads of discussion of connection to MySQL
+
+
+Project - access data hosted on Hadoop HDFS,
+http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
