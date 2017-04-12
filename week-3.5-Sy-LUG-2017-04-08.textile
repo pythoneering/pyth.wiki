@@ -1,9 +1,9 @@
-Round table discussion - whats your interest, background
-------------------------------------------------
+= Round table discussion - whats your interest, background
+
 
 Anthony,
 Tom,
-John W
+John W,
 Gareth, 
 Dave,
 Bill,
@@ -12,27 +12,30 @@ Mike,
 Clive,
 
 
-Interests included:-
-Core python code familiarity,
+== Interests included:-
+Core python code familiarity, libraries of python,
 Technologies around python - IDE, code repository sharing and versioning, git, svn, Anaconda,
 Dive into a project, eg Solitaire card game - PySolFC,  but risk getting side tracked into something of little core interest,
 
 
 List of tools for the project - working with python code, Python V2.x or V3.x,
 
-Suggestions for projects to focus work activity and provide a real life example to work upon:-
+== Suggestions for projects to focus work activity and provide a real life example to work upon:-
 Project - access data hosted on several databases,
 Project - access a file to simulate reading data from a database,
 Project - access an item of data, such as the output of linux date command, or read a file,
+Project - re-write an existing C# application in python,
+Project - re-write an existing Python V2.x application to support Python V3.x.
 
 
+== Practical exercise or "Getting your toes wet"
+We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that this was an ambitious challenge to take on.
 http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
 
-We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that this was an ambitious challenge to take on.
 
 
 
-Update 2017-04-12
+== Update 2017-04-12
 Bill did some googling and found some sources of possible solutions to these project tasks. This list of  references for future study.
 
 Project - access an item of data, such as the output of linux cli command,
