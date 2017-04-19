@@ -21,17 +21,16 @@ Dive into a project, eg Solitaire card game - PySolFC,  but risk getting side tr
 List of tools for the project - working with python code, Python V2.x or V3.x,
 
 == Suggestions for projects to focus work activity and provide a real life example to work upon:-
-Project - access data hosted on several databases,
-Project - access a file to simulate reading data from a database,
-Project - access an item of data, such as the output of linux date command, or read a file,
+Project - python as "glue code" to access data hosted on several databases.  Mocking this up might include accessing a file to simulate reading data from a database, or accessing the output of a linux command.
 Project - re-write an existing C# application in python,
 Project - re-write an existing Python V2.x application to support Python V3.x.
 
 
-== Practical exercise or "Getting your toes wet"
-We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that this was an ambitious challenge to take on.
-http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
+== Practical exercise or "Getting your toes wet": Glue Code project
+The idea was to imagine 2 database processes needing different access protocols, and write a python program that provides a single interface to both.  We wrote a shell script to simulate a running database, and got this far:
 
+We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that piping between independent processes was an ambitious challenge to take on.
+http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
 
 
 
