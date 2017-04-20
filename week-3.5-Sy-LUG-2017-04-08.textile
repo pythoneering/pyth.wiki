@@ -27,12 +27,18 @@ Project - re-write an existing Python V2.x application to support Python V3.x.
 
 
 == Practical exercise or "Getting your toes wet": Glue Code project
-The idea was to imagine 2 database processes needing different access protocols, and write a python program that provides a single interface to both.  We wrote a shell script to simulate a running database, and got this far:
+The idea was to imagine 2 database processes needing different access protocols, and write a python program that provides a single interface to both.  We hastily wrote a shell script to simulate a running database, and got this far:
 
-We tried to make 2x intercommunicating processes to simulate data hosted on several databases, but this link explains that piping between independent processes was an ambitious challenge to take on.
+import subprocess
+pid = subprocess.Popen(["database.sh",stdin=PIPE]
+subprocess.call(["kill", "-1", pid])
+# The above signals the db process causing it to output some data, when really we should use stdin and stdout.
+# We met in a pub, OK?   ;-)   
+
+This link explains that piping between independent processes was an ambitious challenge to take on:
 http://stackoverflow.com/questions/16091112/python-pipe-to-popen-stdin
 
-
+Next time we could instead try out each of the subprocess methods and combine them to create some functionality from the bottom up.  Agile specification FTW.
 
 == Update 2017-04-12
 Bill did some googling and found some sources of possible solutions to these project tasks. This list of  references for future study.
