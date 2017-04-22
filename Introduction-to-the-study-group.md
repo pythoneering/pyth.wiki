@@ -11,4 +11,5 @@ This is home for our shared stuff.  Create an account on github.com then email y
 
 Guru:  someone to turn to when we can't help each other.  Mike has used python for work and has agreed to answer a few questions - thanks!  We still need an I.T. trainer, or a current developer, or a reliable IRC channel or similar.  Suggestions?
 
-People:  Clive, Bill - wiki owners.  Mike - acting guru.
+People:  Clive, Bill - wiki owners.  Mike - acting guru.  John, Anthony, Tom, David C, Gareth, David H, Richard.
+
